@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abdallhelbrazely-a11y.github.io/adawatak/sitemap.xml
+Sitemap: https://abdallhelbrazely-a11y.github.io/sitemap.xml
