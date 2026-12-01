@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحويل الصور إلى PDF أونلاين — مجاني وبدون رفع</title>
+<meta name="description" content="حوّل صور JPG وPNG إلى ملف PDF واحد جاهز للطباعة أو الإرسال. اختار مقاس الصفحة والترتيب، والملف بيتعمل جوه متصفحك.">
+<meta name="keywords" content="صور إلى pdf, تحويل صورة pdf, image to pdf عربي, دمج صور pdf">
+<link rel="canonical" href="https://adawatak.pages.dev/tools/image-to-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدواتك">
+<meta property="og:title" content="تحويل الصور إلى PDF أونلاين — مجاني وبدون رفع">
+<meta property="og:description" content="حوّل صور JPG وPNG إلى ملف PDF واحد جاهز للطباعة أو الإرسال. اختار مقاس الصفحة والترتيب، والملف بيتعمل جوه متصفحك.">
+<meta property="og:url" content="https://adawatak.pages.dev/tools/image-to-pdf.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/vendor/pdf-lib.min.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"صور إلى PDF","url":"https://adawatak.pages.dev/tools/image-to-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"حوّل صور JPG وPNG إلى ملف PDF واحد جاهز للطباعة أو الإرسال. اختار مقاس الصفحة والترتيب، والملف بيتعمل جوه متصفحك.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://adawatak.pages.dev/"},{"@type":"ListItem","position":2,"name":"أدوات الصور","item":"https://adawatak.pages.dev/category/image.html"},{"@type":"ListItem","position":3,"name":"صور إلى PDF","item":"https://adawatak.pages.dev/tools/image-to-pdf.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"أقصى عدد صور؟","acceptedAnswer":{"@type":"Answer","text":"مفيش حد ثابت، لكن فوق 30–50 صورة على الموبايل المتصفح ممكن يبقى بطيء. الأفضل تعملهم على دفعات."}},{"@type":"Question","name":"الصور بتترفع؟","acceptedAnswer":{"@type":"Answer","text":"لأ، إنشاء الـPDF بيتم بالكامل جوه المتصفح."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="أدواتك — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">أ</span>
+      <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+  </div>
+  <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
+</header>
+<main id="main">
+<div class="wrap page-head">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a> / <a href="/category/image.html">أدوات الصور</a> / صور إلى PDF</nav>
+  <h1>تحويل الصور إلى PDF</h1>
+  <p class="lead">اختار الصور بالترتيب اللي عايزه، والأداة بتعملهم ملف PDF واحد على جهازك.</p>
+</div>
+<div class="wrap layout-2col">
+  <div class="main-col">
+    <section class="tool-panel" id="tool"><label class="field" for="ip-files"><span class="lbl">الصور (بالترتيب)</span><input id="ip-files" type="file" accept="image/*" multiple></label>
+<div class="grid-2">
+  <label class="field"><span class="lbl">مقاس الصفحة</span>
+    <select id="ip-size"><option value="a4">A4</option><option value="letter">Letter</option><option value="fit">بمقاس الصورة</option></select></label>
+  <label class="field"><span class="lbl">الهامش (مم)</span><input id="ip-margin" type="number" min="0" max="50" value="10"></label>
+</div>
+<div class="btn-row"><button class="btn" id="ip-run" type="button">اعمل PDF</button></div>
+<div id="ip-result"></div>
+<p class="hint">الصور بتترتب بنفس ترتيب اختيارها. لو محتاج ترتيب مختلف، اختارهم بالترتيب الصح من الأول.</p></section>
+    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
+    
+    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>أقصى عدد صور؟</summary><p>مفيش حد ثابت، لكن فوق 30–50 صورة على الموبايل المتصفح ممكن يبقى بطيء. الأفضل تعملهم على دفعات.</p></details><details><summary>الصور بتترفع؟</summary><p>لأ، إنشاء الـPDF بيتم بالكامل جوه المتصفح.</p></details></section>
+    <nav class="pager" aria-label="التنقل بين الأدوات">
+    <a href="/tools/image-converter.html" class="prev"><span>← الأداة السابقة</span><strong>تحويل صيغة الصور</strong></a>
+    <a href="/tools/merge-pdf.html" class="next"><span>الأداة التالية →</span><strong>دمج ملفات PDF</strong></a>
+  </nav>
+    <section class="related"><h2>أدوات تانية تفيدك</h2><div class="grid"><a class="tool-card" href="/tools/image-compressor.html">
+  <span class="tool-icon" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></span>
+  <span class="tool-body"><strong>ضغط الصور</strong><span>قلّل حجم JPG وPNG وWebP بدون رفع</span></span>
+  <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a><a class="tool-card" href="/tools/image-resizer.html">
+  <span class="tool-icon" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="12" height="12" rx="2"/><path d="M15 15h6v6h-6z" opacity=".45"/><path d="M14 10l6-6"/></svg></span>
+  <span class="tool-body"><strong>تغيير مقاس الصور</strong><span>حدد العرض والارتفاع بالبكسل</span></span>
+  <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a><a class="tool-card" href="/tools/image-converter.html">
+  <span class="tool-icon" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 10-3 6.2"/><path d="M20 4v5h-5"/></svg></span>
+  <span class="tool-body"><strong>تحويل صيغة الصور</strong><span>JPG ↔ PNG ↔ WebP</span></span>
+  <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a></div></section>
+  </div>
+  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+</div>
+<script src="/assets/tools/image-to-pdf.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand brand-footer"><span class="brand-mark" aria-hidden="true">أ</span><strong>أدواتك</strong></div>
+      <p>أدوات مجانية بالعربي للصور وPDF والنصوص والحسابات. تشتغل داخل متصفحك، ملفاتك ما تطلعش من جهازك، وبدون تسجيل.</p>
+    </div>
+    <div><h3>الأقسام</h3><ul><li><a href="/category/image.html">أدوات الصور</a></li><li><a href="/category/pdf.html">أدوات PDF</a></li><li><a href="/category/text.html">أدوات النصوص</a></li><li><a href="/category/dev.html">أدوات المطورين</a></li><li><a href="/category/calc.html">حاسبات</a></li><li><a href="/category/daily.html">أدوات يومية</a></li></ul></div>
+    <div><h3>الموقع</h3><ul>
+      <li><a href="/about.html">عن الموقع</a></li>
+      <li><a href="/contact.html">تواصل معنا</a></li>
+      <li><a href="/privacy.html">سياسة الخصوصية</a></li>
+      <li><a href="/terms.html">شروط الاستخدام</a></li>
+    </ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 أدواتك. كل الأدوات مجانية للاستخدام الشخصي والتجاري.</span>
+    <span>الملفات بتتعالج جوه متصفحك — مفيش رفع لأي سيرفر.</span>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
