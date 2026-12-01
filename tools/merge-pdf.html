@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دمج ملفات PDF أونلاين مجانًا — بدون رفع وبدون تسجيل</title>
+<meta name="description" content="ادمج ملفين PDF أو أكتر في ملف واحد بالترتيب اللي تختاره. الدمج بيتم جوه متصفحك، وملفاتك مش بتترفع على أي سيرفر.">
+<meta name="keywords" content="دمج pdf, ضم ملفات pdf, merge pdf عربي, تجميع pdf">
+<link rel="canonical" href="https://adawatak.pages.dev/tools/merge-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدواتك">
+<meta property="og:title" content="دمج ملفات PDF أونلاين مجانًا — بدون رفع وبدون تسجيل">
+<meta property="og:description" content="ادمج ملفين PDF أو أكتر في ملف واحد بالترتيب اللي تختاره. الدمج بيتم جوه متصفحك، وملفاتك مش بتترفع على أي سيرفر.">
+<meta property="og:url" content="https://adawatak.pages.dev/tools/merge-pdf.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/vendor/pdf-lib.min.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"دمج ملفات PDF","url":"https://adawatak.pages.dev/tools/merge-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"ادمج ملفين PDF أو أكتر في ملف واحد بالترتيب اللي تختاره. الدمج بيتم جوه متصفحك، وملفاتك مش بتترفع على أي سيرفر.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://adawatak.pages.dev/"},{"@type":"ListItem","position":2,"name":"أدوات PDF","item":"https://adawatak.pages.dev/category/pdf.html"},{"@type":"ListItem","position":3,"name":"دمج ملفات PDF","item":"https://adawatak.pages.dev/tools/merge-pdf.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"الملفات المحمية بكلمة سر بتشتغل؟","acceptedAnswer":{"@type":"Answer","text":"لأ، الملفات المشفّرة أو المحمية بكلمة سر مش بتتقرأ. شيل الحماية الأول (من برنامج قارئ PDF) وبعدين ادمجها."}},{"@type":"Question","name":"فيه حد لعدد الملفات؟","acceptedAnswer":{"@type":"Answer","text":"مفيش حد ثابت، لكن الملفات الكبيرة جدًا (أكتر من 100 ميجا إجمالًا) ممكن تبطّأ على الموبايل."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="أدواتك — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">أ</span>
+      <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+  </div>
+  <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
+</header>
+<main id="main">
+<div class="wrap page-head">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a> / <a href="/category/pdf.html">أدوات PDF</a> / دمج ملفات PDF</nav>
+  <h1>دمج ملفات PDF</h1>
+  <p class="lead">اختار الملفات بالترتيب، والأداة بتجمعهم في PDF واحد على جهازك.</p>
+</div>
+<div class="wrap layout-2col">
+  <div class="main-col">
+    <section class="tool-panel" id="tool"><label class="field" for="mg-files"><span class="lbl">ملفات PDF (بالترتيب)</span><input id="mg-files" type="file" accept="application/pdf" multiple></label>
+<div class="btn-row"><button class="btn" id="mg-run" type="button">ادمج الملفات</button></div>
+<div id="mg-result"></div>
+<p class="hint">الترتيب بيتبع ترتيب اختيارك للملفات. لو محتاج ترتيب تاني، اختارهم بالترتيب الصح أو استخدم أداة استخراج الصفحات بعد الدمج.</p></section>
+    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار ملفات PDF (بالترتيب المطلوب).</li><li>اضغط «ادمج الملفات».</li><li>حمّل الملف الناتج.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>الملفات المحمية بكلمة سر بتشتغل؟</summary><p>لأ، الملفات المشفّرة أو المحمية بكلمة سر مش بتتقرأ. شيل الحماية الأول (من برنامج قارئ PDF) وبعدين ادمجها.</p></details><details><summary>فيه حد لعدد الملفات؟</summary><p>مفيش حد ثابت، لكن الملفات الكبيرة جدًا (أكتر من 100 ميجا إجمالًا) ممكن تبطّأ على الموبايل.</p></details></section>
+    <nav class="pager" aria-label="التنقل بين الأدوات">
+    <a href="/tools/image-to-pdf.html" class="prev"><span>← الأداة السابقة</span><strong>صور إلى PDF</strong></a>
+    <a href="/tools/split-pdf.html" class="next"><span>الأداة التالية →</span><strong>استخراج صفحات PDF</strong></a>
+  </nav>
+    <section class="related"><h2>أدوات تانية تفيدك</h2><div class="grid"><a class="tool-card" href="/tools/split-pdf.html">
+  <span class="tool-icon" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/><path d="M8 7.6L20 18M8 16.4L20 6"/></svg></span>
+  <span class="tool-body"><strong>استخراج صفحات PDF</strong><span>استخرج صفحات أو قسّم الملف</span></span>
+  <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a></div></section>
+  </div>
+  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+</div>
+<script src="/assets/tools/merge-pdf.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand brand-footer"><span class="brand-mark" aria-hidden="true">أ</span><strong>أدواتك</strong></div>
+      <p>أدوات مجانية بالعربي للصور وPDF والنصوص والحسابات. تشتغل داخل متصفحك، ملفاتك ما تطلعش من جهازك، وبدون تسجيل.</p>
+    </div>
+    <div><h3>الأقسام</h3><ul><li><a href="/category/image.html">أدوات الصور</a></li><li><a href="/category/pdf.html">أدوات PDF</a></li><li><a href="/category/text.html">أدوات النصوص</a></li><li><a href="/category/dev.html">أدوات المطورين</a></li><li><a href="/category/calc.html">حاسبات</a></li><li><a href="/category/daily.html">أدوات يومية</a></li></ul></div>
+    <div><h3>الموقع</h3><ul>
+      <li><a href="/about.html">عن الموقع</a></li>
+      <li><a href="/contact.html">تواصل معنا</a></li>
+      <li><a href="/privacy.html">سياسة الخصوصية</a></li>
+      <li><a href="/terms.html">شروط الاستخدام</a></li>
+    </ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 أدواتك. كل الأدوات مجانية للاستخدام الشخصي والتجاري.</span>
+    <span>الملفات بتتعالج جوه متصفحك — مفيش رفع لأي سيرفر.</span>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
