@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقسيم PDF واستخراج الصفحات أونلاين — مجاني</title>
+<meta name="description" content="استخرج صفحات محددة من أي PDF (زي 1-3,5) أو قسّم الملف لصفحات منفصلة. بيشتغل جوه المتصفح بدون رفع الملف.">
+<meta name="keywords" content="تقسيم pdf, استخراج صفحات pdf, split pdf عربي, حذف صفحات pdf">
+<link rel="canonical" href="https://adawatak.pages.dev/tools/split-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدواتك">
+<meta property="og:title" content="تقسيم PDF واستخراج الصفحات أونلاين — مجاني">
+<meta property="og:description" content="استخرج صفحات محددة من أي PDF (زي 1-3,5) أو قسّم الملف لصفحات منفصلة. بيشتغل جوه المتصفح بدون رفع الملف.">
+<meta property="og:url" content="https://adawatak.pages.dev/tools/split-pdf.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/vendor/pdf-lib.min.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"استخراج صفحات PDF","url":"https://adawatak.pages.dev/tools/split-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"استخرج صفحات محددة من أي PDF (زي 1-3,5) أو قسّم الملف لصفحات منفصلة. بيشتغل جوه المتصفح بدون رفع الملف.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://adawatak.pages.dev/"},{"@type":"ListItem","position":2,"name":"أدوات PDF","item":"https://adawatak.pages.dev/category/pdf.html"},{"@type":"ListItem","position":3,"name":"استخراج صفحات PDF","item":"https://adawatak.pages.dev/tools/split-pdf.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إزاي أحذف صفحات من PDF؟","acceptedAnswer":{"@type":"Answer","text":"اكتب أرقام الصفحات اللي عايز تحتفظ بيها بس (مثلًا لو الملف 10 صفحات وعايز تحذف صفحة 4، اكتب 1-3,5-10). الناتج بيبقى الملف من غيرها."}},{"@type":"Question","name":"الترقيم بيبدأ من كام؟","acceptedAnswer":{"@type":"Answer","text":"من 1، يعني أول صفحة في الملف رقمها 1."}}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="أدواتك — الرئيسية">
+      <span class="brand-mark" aria-hidden="true">أ</span>
+      <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+  </div>
+  <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
+</header>
+<main id="main">
+<div class="wrap page-head">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a> / <a href="/category/pdf.html">أدوات PDF</a> / استخراج صفحات PDF</nav>
+  <h1>استخراج صفحات PDF</h1>
+  <p class="lead">حدد أرقام الصفحات اللي محتاجها، أو قسّم الملف كله لصفحات منفصلة.</p>
+</div>
+<div class="wrap layout-2col">
+  <div class="main-col">
+    <section class="tool-panel" id="tool"><label class="field" for="sp-file"><span class="lbl">ملف PDF</span><input id="sp-file" type="file" accept="application/pdf"></label>
+<p class="hint" id="sp-info">اختار ملف عشان نعرف عدد صفحاته.</p>
+<label class="field" for="sp-range"><span class="lbl">الصفحات المطلوبة (مثال: 1-3,5,8)</span><input id="sp-range" type="text" placeholder="1-3,5"></label>
+<div class="btn-row">
+  <button class="btn" id="sp-run" type="button">استخرج الصفحات</button>
+  <button class="btn secondary" id="sp-all" type="button">قسّم كل صفحة كملف</button>
+</div>
+<div id="sp-result"></div></section>
+    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
+    
+    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>إزاي أحذف صفحات من PDF؟</summary><p>اكتب أرقام الصفحات اللي عايز تحتفظ بيها بس (مثلًا لو الملف 10 صفحات وعايز تحذف صفحة 4، اكتب 1-3,5-10). الناتج بيبقى الملف من غيرها.</p></details><details><summary>الترقيم بيبدأ من كام؟</summary><p>من 1، يعني أول صفحة في الملف رقمها 1.</p></details></section>
+    <nav class="pager" aria-label="التنقل بين الأدوات">
+    <a href="/tools/merge-pdf.html" class="prev"><span>← الأداة السابقة</span><strong>دمج ملفات PDF</strong></a>
+    <a href="/tools/json-formatter.html" class="next"><span>الأداة التالية →</span><strong>منسّق JSON</strong></a>
+  </nav>
+    <section class="related"><h2>أدوات تانية تفيدك</h2><div class="grid"><a class="tool-card" href="/tools/merge-pdf.html">
+  <span class="tool-icon" aria-hidden="true"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v5a4 4 0 004 4h6"/><path d="M5 20v-5a4 4 0 014-4h6"/><path d="M15 9l4 4-4 4"/></svg></span>
+  <span class="tool-body"><strong>دمج ملفات PDF</strong><span>اجمع أكتر من PDF في ملف واحد</span></span>
+  <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</a></div></section>
+  </div>
+  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+</div>
+<script src="/assets/tools/split-pdf.js" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="brand brand-footer"><span class="brand-mark" aria-hidden="true">أ</span><strong>أدواتك</strong></div>
+      <p>أدوات مجانية بالعربي للصور وPDF والنصوص والحسابات. تشتغل داخل متصفحك، ملفاتك ما تطلعش من جهازك، وبدون تسجيل.</p>
+    </div>
+    <div><h3>الأقسام</h3><ul><li><a href="/category/image.html">أدوات الصور</a></li><li><a href="/category/pdf.html">أدوات PDF</a></li><li><a href="/category/text.html">أدوات النصوص</a></li><li><a href="/category/dev.html">أدوات المطورين</a></li><li><a href="/category/calc.html">حاسبات</a></li><li><a href="/category/daily.html">أدوات يومية</a></li></ul></div>
+    <div><h3>الموقع</h3><ul>
+      <li><a href="/about.html">عن الموقع</a></li>
+      <li><a href="/contact.html">تواصل معنا</a></li>
+      <li><a href="/privacy.html">سياسة الخصوصية</a></li>
+      <li><a href="/terms.html">شروط الاستخدام</a></li>
+    </ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 أدواتك. كل الأدوات مجانية للاستخدام الشخصي والتجاري.</span>
+    <span>الملفات بتتعالج جوه متصفحك — مفيش رفع لأي سيرفر.</span>
+  </div>
+</footer>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
