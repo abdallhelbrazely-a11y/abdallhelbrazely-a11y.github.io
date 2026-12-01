@@ -1,0 +1,2 @@
+# ضع سطر ads.txt بتاع شبكة الإعلانات هنا بعد الموافقة. مثال AdSense:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
