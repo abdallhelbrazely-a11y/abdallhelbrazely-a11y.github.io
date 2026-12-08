@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ترتيب وحذف الأسطر المكررة","url":"https://abdallhelbrazely-a11y.github.io/tools/line-tools.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"احذف الأسطر المكررة من أي قائمة، رتّبها أبجديًا أو عكسيًا، رقّم الأسطر، أو اخلطها عشوائيًا. أداة مجانية بدون رفع الملف.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات النصوص","item":"https://abdallhelbrazely-a11y.github.io/category/text.html"},{"@type":"ListItem","position":3,"name":"ترتيب وحذف الأسطر المكررة","item":"https://abdallhelbrazely-a11y.github.io/tools/line-tools.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"الترتيب بيشتغل مع العربي صح؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، الترتيب بيستخدم مقارنة لغوية حقيقية (localeCompare) مع إعدادات عربية، فالترتيب بيتبع الأبجدية العربية مش ترتيب الحروف في الكود."}},{"@type":"Question","name":"الترتيب بيميّز بين حروف كبيرة وصغيرة؟","acceptedAnswer":{"@type":"Answer","text":"الترتيب مش بيفرّق. حذف المكرر بس هو اللي بياخد خيار «تجاهل حالة الحروف»."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "الترتيب بيشتغل مع العربي صح؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بيستخدم ترتيب الحروف الأبجدية مع مراعاة إن العربي بيتكتب من اليمين، فالنتيجة بتكون منطقية مش معكوسة."}}, {"@type": "Question", "name": "شيل المكرر حساس لحالة الحروف؟", "acceptedAnswer": {"@type": "Answer", "text": "المقارنة بتتم على النص زي ما هو، فـ«أحمد» و«احمد» بيتحسبوا مختلفين. نظّف النص الأول لو عايز توحّد الشكل."}}, {"@type": "Question", "name": "ينفع أستخدمه في قايمة إيميلات أو أرقام؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، وده أشهر استخدام. بترتب القايمة وتشيل التكرار قبل ما تبعت أو تستورد."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -65,9 +65,15 @@
   <button class="btn small" id="lt-copy" type="button">نسخ الناتج</button>
   <button class="btn secondary small" id="lt-dl" type="button">تحميل txt</button>
 </div></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>الترتيب بيشتغل مع العربي صح؟</summary><p>أيوه، الترتيب بيستخدم مقارنة لغوية حقيقية (localeCompare) مع إعدادات عربية، فالترتيب بيتبع الأبجدية العربية مش ترتيب الحروف في الكود.</p></details><details><summary>الترتيب بيميّز بين حروف كبيرة وصغيرة؟</summary><p>الترتيب مش بيفرّق. حذف المكرر بس هو اللي بياخد خيار «تجاهل حالة الحروف».</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>الصق القايمة أو الأسطر في المربع، سطر لكل عنصر.</li><li>اختار العملية: شيل المكرر، رتّب أبجديًا، أو رقّم الأسطر.</li><li>تقدر تجمع أكتر من عملية في نفس المرة.</li><li>النتيجة بتظهر في مربع منفصل، راجعها قبل النسخ.</li><li>دوس «نسخ» وخد القايمة جاهزة.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>الترتيب بيشتغل مع العربي صح؟</summary><p>أيوه، بيستخدم ترتيب الحروف الأبجدية مع مراعاة إن العربي بيتكتب من اليمين، فالنتيجة بتكون منطقية مش معكوسة.</p></details>
+    <details><summary>شيل المكرر حساس لحالة الحروف؟</summary><p>المقارنة بتتم على النص زي ما هو، فـ«أحمد» و«احمد» بيتحسبوا مختلفين. نظّف النص الأول لو عايز توحّد الشكل.</p></details>
+    <details><summary>ينفع أستخدمه في قايمة إيميلات أو أرقام؟</summary><p>أيوه، وده أشهر استخدام. بترتب القايمة وتشيل التكرار قبل ما تبعت أو تستورد.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/clean-arabic-text.html">تنظيف النص العربي قبل النشر</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/text-cleaner.html" class="prev"><span>← الأداة السابقة</span><strong>تنظيف النص</strong></a>
     <a href="/tools/text-reverse.html" class="next"><span>الأداة التالية →</span><strong>عكس النص</strong></a>
@@ -90,7 +96,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/line-tools.js" defer></script>
 </main>

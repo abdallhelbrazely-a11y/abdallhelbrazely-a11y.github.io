@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"محول الوحدات","url":"https://abdallhelbrazely-a11y.github.io/tools/unit-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"حوّل بين وحدات الطول والوزن والمساحة والحجم ودرجة الحرارة وحجم البيانات بسهولة. محول مجاني بالعربي.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"حاسبات","item":"https://abdallhelbrazely-a11y.github.io/category/calc.html"},{"@type":"ListItem","position":3,"name":"محول الوحدات","item":"https://abdallhelbrazely-a11y.github.io/tools/unit-converter.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"التحويلات دقيقة؟","acceptedAnswer":{"@type":"Answer","text":"التحويلات مبنية على معاملات قياسية (مثل 1 كيلو = 2.20462 باوند). الفروق بتظهر في الأرقام العشرية الصغيرة."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "التحويل دقيق؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بمعاملات قياسية. الفروق الصغيرة جدًا بتيجي من التقريب في العرض بس."}}, {"@type": "Question", "name": "الحرارة بتتحول إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "الحرارة مش ضرب في رقم واحد زي الطول، ليها معادلة فيها جمع. الأداة بتعملها صح للثلاث وحدات: سيليزيوس وفهرنهايت وكلفن."}}, {"@type": "Question", "name": "وحدات البيانات بتفرق بين ميجا وميبا؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه. الميجابايت = 1000 كيلوبايت، والميبايت = 1024 كيبايت. الأداة بتوضح الفرق لأن ده بيفرق في حجم الملفات والاشتراكات."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -62,9 +62,14 @@
   <label class="field"><span class="lbl">إلى</span><select id="uc-to"></select></label>
 </div>
 <div class="stats" id="uc-result"></div></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>التحويلات دقيقة؟</summary><p>التحويلات مبنية على معاملات قياسية (مثل 1 كيلو = 2.20462 باوند). الفروق بتظهر في الأرقام العشرية الصغيرة.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار نوع الوحدة: طول، وزن، مساحة، حجم، حرارة، أو بيانات.</li><li>اكتب القيمة واختار الوحدة الأصلية.</li><li>اختار الوحدة اللي عايز تحول لها.</li><li>النتيجة بتظهر على طول.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>التحويل دقيق؟</summary><p>أيوه، بمعاملات قياسية. الفروق الصغيرة جدًا بتيجي من التقريب في العرض بس.</p></details>
+    <details><summary>الحرارة بتتحول إزاي؟</summary><p>الحرارة مش ضرب في رقم واحد زي الطول، ليها معادلة فيها جمع. الأداة بتعملها صح للثلاث وحدات: سيليزيوس وفهرنهايت وكلفن.</p></details>
+    <details><summary>وحدات البيانات بتفرق بين ميجا وميبا؟</summary><p>أيوه. الميجابايت = 1000 كيلوبايت، والميبايت = 1024 كيبايت. الأداة بتوضح الفرق لأن ده بيفرق في حجم الملفات والاشتراكات.</p></details>
+    </section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/date-diff.html" class="prev"><span>← الأداة السابقة</span><strong>الفرق بين تاريخين</strong></a>
     <a href="/tools/qr-generator.html" class="next"><span>الأداة التالية →</span><strong>مولّد رمز QR</strong></a>
@@ -87,7 +92,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/unit-converter.js" defer></script>
 </main>

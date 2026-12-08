@@ -23,7 +23,7 @@
 <script src="/assets/vendor/qrcode.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"مولّد رمز QR","url":"https://abdallhelbrazely-a11y.github.io/tools/qr-generator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"اعمل رمز QR لأي رابط أو نص أو رقم واتساب، وحمّله PNG بجودة عالية. مجاني وبدون تسجيل، وبيتعمل جوه المتصفح.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات يومية","item":"https://abdallhelbrazely-a11y.github.io/category/daily.html"},{"@type":"ListItem","position":3,"name":"مولّد رمز QR","item":"https://abdallhelbrazely-a11y.github.io/tools/qr-generator.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"الرموز بتفضل شغالة للأبد؟","acceptedAnswer":{"@type":"Answer","text":"أيوه، رمز QR ثابت (static) بيحتوي النص نفسه، فمفيش سيرفر ممكن يقف ويوقف الرمز. بس لو غيّرت الرابط، لازم تعمل رمز جديد."}},{"@type":"Question","name":"أقصى طول للنص؟","acceptedAnswer":{"@type":"Answer","text":"في حدود 2,900 حرف للرموز المتوسطة، لكن كل ما النص يطول الرمز بيبقى أكثف وأصعب في القراءة من بعيد. للروابط الطويلة استخدم رابط مختصر."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "الكود بيشتغل بدون إنترنت؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه. الكود نفسه صورة عادية، واللي بيمسحه بيفتح الرابط على جهازه."}}, {"@type": "Question", "name": "ينفع أعمل QR لرقم واتساب؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، اكتب الرابط بالشكل https://wa.me/20xxxxxxxxxx واطبعه، وده بيشتغل مع أي حد بيمسح الكود."}}, {"@type": "Question", "name": "فيه حد لطول النص؟", "acceptedAnswer": {"@type": "Answer", "text": "الحد العملي حوالي 300 حرف. النص الأطول بيعمل كود أكثف وصعب المسح من مسافة."}}, {"@type": "Question", "name": "الكود بيتحفظ عندكم؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، التوليد بيتم في المتصفح، والصورة بتتحمل على جهازك."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -59,9 +59,16 @@
 <p class="err" id="qr-msg" hidden></p>
 <div class="row" style="justify-content:center"><canvas id="qr-canvas" class="preview" width="256" height="256"></canvas></div>
 <p class="hint">لو الرمز مخصص للطباعة، استخدم مقاس 1000 بكسل أو أكتر وتصحيح أخطاء H.</p></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>الرموز بتفضل شغالة للأبد؟</summary><p>أيوه، رمز QR ثابت (static) بيحتوي النص نفسه، فمفيش سيرفر ممكن يقف ويوقف الرمز. بس لو غيّرت الرابط، لازم تعمل رمز جديد.</p></details><details><summary>أقصى طول للنص؟</summary><p>في حدود 2,900 حرف للرموز المتوسطة، لكن كل ما النص يطول الرمز بيبقى أكثف وأصعب في القراءة من بعيد. للروابط الطويلة استخدم رابط مختصر.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اكتب الرابط أو النص اللي عايزه في الكود.</li><li>اختار المقاس.</li><li>دوس «توليد».</li><li>نزّل صورة الـQR واستخدمها في الطباعة أو العرض.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>الكود بيشتغل بدون إنترنت؟</summary><p>أيوه. الكود نفسه صورة عادية، واللي بيمسحه بيفتح الرابط على جهازه.</p></details>
+    <details><summary>ينفع أعمل QR لرقم واتساب؟</summary><p>أيوه، اكتب الرابط بالشكل https://wa.me/20xxxxxxxxxx واطبعه، وده بيشتغل مع أي حد بيمسح الكود.</p></details>
+    <details><summary>فيه حد لطول النص؟</summary><p>الحد العملي حوالي 300 حرف. النص الأطول بيعمل كود أكثف وصعب المسح من مسافة.</p></details>
+    <details><summary>الكود بيتحفظ عندكم؟</summary><p>لأ، التوليد بيتم في المتصفح، والصورة بتتحمل على جهازك.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/qr-codes-guide.html">رموز QR: من الرابط للمنيو المطبوع</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/unit-converter.html" class="prev"><span>← الأداة السابقة</span><strong>محول الوحدات</strong></a>
     <a href="/tools/password-generator.html" class="next"><span>الأداة التالية →</span><strong>مولّد كلمات السر</strong></a>
@@ -72,7 +79,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/qr-generator.js" defer></script>
 </main>

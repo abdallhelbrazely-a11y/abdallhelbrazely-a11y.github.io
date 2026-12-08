@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"منسّق JSON","url":"https://abdallhelbrazely-a11y.github.io/tools/json-formatter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"نسّق JSON أو صغّره أو تحقق منه، مع تحديد مكان الخطأ بالظبط. أداة مجانية للمطورين تشتغل في المتصفح بدون رفع الكود.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات المطورين","item":"https://abdallhelbrazely-a11y.github.io/category/dev.html"},{"@type":"ListItem","position":3,"name":"منسّق JSON","item":"https://abdallhelbrazely-a11y.github.io/tools/json-formatter.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"الأداة بتقبل JSON غير صحيح؟","acceptedAnswer":{"@type":"Answer","text":"لأ، الأداة بتستخدم محلل JSON الرسمي، ولو فيه خطأ بتوريك رقم السطر والعمود عشان تلاقيه بسرعة."}},{"@type":"Question","name":"هل الكود بيتبعت لسيرفر؟","acceptedAnswer":{"@type":"Answer","text":"لأ، التنسيق بيتم جوه المتصفح، والكود مش بيترفع."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "الأداة بتصلّح الـJSON الغلط؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، بتقولك فين الخطأ بس. التصليح لازم يكون منك، لأن الأداة مش بتعرف تقصد إيه."}}, {"@type": "Question", "name": "بيشتغل مع العربي؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، النصوص العربية بتظهر زي ما هي. بس خد بالك من علامات التنصيص، لازم تكون إنجليزية \"."}}, {"@type": "Question", "name": "فيه حد لحجم النص؟", "acceptedAnswer": {"@type": "Answer", "text": "مفيش حد ثابت، لكن الملفات الكبيرة جدًا (فوق 5 ميجا) ممكن تبطأ المتصفح."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -64,9 +64,14 @@
   <button class="btn small" id="js-copy" type="button">نسخ</button>
   <button class="btn secondary small" id="js-dl" type="button">تحميل .json</button>
 </div></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>الأداة بتقبل JSON غير صحيح؟</summary><p>لأ، الأداة بتستخدم محلل JSON الرسمي، ولو فيه خطأ بتوريك رقم السطر والعمود عشان تلاقيه بسرعة.</p></details><details><summary>هل الكود بيتبعت لسيرفر؟</summary><p>لأ، التنسيق بيتم جوه المتصفح، والكود مش بيترفع.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>الصق نص JSON في المربع.</li><li>دوس «تنسيق» عشان يترتب ويبان بشكل مقروء.</li><li>لو فيه خطأ، الأداة بتقولك مكانه فين.</li><li>دوس «تصغير» لو عايز نسخة مضغوطة من غير مسافات.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>الأداة بتصلّح الـJSON الغلط؟</summary><p>لأ، بتقولك فين الخطأ بس. التصليح لازم يكون منك، لأن الأداة مش بتعرف تقصد إيه.</p></details>
+    <details><summary>بيشتغل مع العربي؟</summary><p>أيوه، النصوص العربية بتظهر زي ما هي. بس خد بالك من علامات التنصيص، لازم تكون إنجليزية ".</p></details>
+    <details><summary>فيه حد لحجم النص؟</summary><p>مفيش حد ثابت، لكن الملفات الكبيرة جدًا (فوق 5 ميجا) ممكن تبطأ المتصفح.</p></details>
+    </section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/split-pdf.html" class="prev"><span>← الأداة السابقة</span><strong>استخراج صفحات PDF</strong></a>
     <a href="/tools/base64.html" class="next"><span>الأداة التالية →</span><strong>Base64</strong></a>
@@ -85,7 +90,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/json-formatter.js" defer></script>
 </main>

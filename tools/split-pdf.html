@@ -23,7 +23,7 @@
 <script src="/assets/vendor/pdf-lib.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"استخراج صفحات PDF","url":"https://abdallhelbrazely-a11y.github.io/tools/split-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"استخرج صفحات محددة من أي PDF (زي 1-3,5) أو قسّم الملف لصفحات منفصلة. بيشتغل جوه المتصفح بدون رفع الملف.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات PDF","item":"https://abdallhelbrazely-a11y.github.io/category/pdf.html"},{"@type":"ListItem","position":3,"name":"استخراج صفحات PDF","item":"https://abdallhelbrazely-a11y.github.io/tools/split-pdf.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إزاي أحذف صفحات من PDF؟","acceptedAnswer":{"@type":"Answer","text":"اكتب أرقام الصفحات اللي عايز تحتفظ بيها بس (مثلًا لو الملف 10 صفحات وعايز تحذف صفحة 4، اكتب 1-3,5-10). الناتج بيبقى الملف من غيرها."}},{"@type":"Question","name":"الترقيم بيبدأ من كام؟","acceptedAnswer":{"@type":"Answer","text":"من 1، يعني أول صفحة في الملف رقمها 1."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أعرف أرقام الصفحات منين؟", "acceptedAnswer": {"@type": "Answer", "text": "من عداد الصفحات في أي قارئ PDF، أو من ترتيب الصفحات في الملف نفسه. الصفحة الأولى رقمها 1."}}, {"@type": "Question", "name": "ينفع أستخرج صفحة واحدة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، اكتب رقم الصفحة بس وهتطلع لوحدها في ملف."}}, {"@type": "Question", "name": "الملف الأصلي بيتغير؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. الاستخراج بيعمل ملفات جديدة، والأصلي بيفضل زي ما هو عندك."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -52,9 +52,15 @@
   <button class="btn secondary" id="sp-all" type="button">قسّم كل صفحة كملف</button>
 </div>
 <div id="sp-result"></div></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>إزاي أحذف صفحات من PDF؟</summary><p>اكتب أرقام الصفحات اللي عايز تحتفظ بيها بس (مثلًا لو الملف 10 صفحات وعايز تحذف صفحة 4، اكتب 1-3,5-10). الناتج بيبقى الملف من غيرها.</p></details><details><summary>الترقيم بيبدأ من كام؟</summary><p>من 1، يعني أول صفحة في الملف رقمها 1.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار ملف الـPDF.</li><li>اكتب أرقام الصفحات اللي عايزها، أو اختار تقسيم الملف كله.</li><li>دوس «استخراج» أو «تقسيم».</li><li>نزّل الملف أو الملفات الناتجة.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>أعرف أرقام الصفحات منين؟</summary><p>من عداد الصفحات في أي قارئ PDF، أو من ترتيب الصفحات في الملف نفسه. الصفحة الأولى رقمها 1.</p></details>
+    <details><summary>ينفع أستخرج صفحة واحدة؟</summary><p>أيوه، اكتب رقم الصفحة بس وهتطلع لوحدها في ملف.</p></details>
+    <details><summary>الملف الأصلي بيتغير؟</summary><p>لأ. الاستخراج بيعمل ملفات جديدة، والأصلي بيفضل زي ما هو عندك.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/merge-split-pdf.html">دمج وتقسيم ملفات PDF: الطريقة الصح</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/merge-pdf.html" class="prev"><span>← الأداة السابقة</span><strong>دمج ملفات PDF</strong></a>
     <a href="/tools/json-formatter.html" class="next"><span>الأداة التالية →</span><strong>منسّق JSON</strong></a>
@@ -65,7 +71,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/split-pdf.js" defer></script>
 </main>

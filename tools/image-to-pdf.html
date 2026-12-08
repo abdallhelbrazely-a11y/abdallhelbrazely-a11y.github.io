@@ -23,7 +23,7 @@
 <script src="/assets/vendor/pdf-lib.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"صور إلى PDF","url":"https://abdallhelbrazely-a11y.github.io/tools/image-to-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"حوّل صور JPG وPNG إلى ملف PDF واحد جاهز للطباعة أو الإرسال. اختار مقاس الصفحة والترتيب، والملف بيتعمل جوه متصفحك.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات الصور","item":"https://abdallhelbrazely-a11y.github.io/category/image.html"},{"@type":"ListItem","position":3,"name":"صور إلى PDF","item":"https://abdallhelbrazely-a11y.github.io/tools/image-to-pdf.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"أقصى عدد صور؟","acceptedAnswer":{"@type":"Answer","text":"مفيش حد ثابت، لكن فوق 30–50 صورة على الموبايل المتصفح ممكن يبقى بطيء. الأفضل تعملهم على دفعات."}},{"@type":"Question","name":"الصور بتترفع؟","acceptedAnswer":{"@type":"Answer","text":"لأ، إنشاء الـPDF بيتم بالكامل جوه المتصفح."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ينفع أضم صور من الموبايل؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، من معرض الصور أو الكاميرا. الملفات بتفضل على جهازك والتحويل بيتم في المتصفح."}}, {"@type": "Question", "name": "الـPDF بيطلع بحجم كبير؟", "acceptedAnswer": {"@type": "Answer", "text": "لو الصور كبيرة، اضغطها الأول بأداة ضغط الصور وبعدها حوّلها PDF، الحجم بينزل بشكل واضح."}}, {"@type": "Question", "name": "أقدر أضيف صور لملف PDF موجود؟", "acceptedAnswer": {"@type": "Answer", "text": "الأداة دي بتعمل ملف جديد من صور. لو عايز تضيف على ملف موجود، استخدم أداة دمج ملفات PDF."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -53,9 +53,15 @@
 <div class="btn-row"><button class="btn" id="ip-run" type="button">اعمل PDF</button></div>
 <div id="ip-result"></div>
 <p class="hint">الصور بتترتب بنفس ترتيب اختيارها. لو محتاج ترتيب مختلف، اختارهم بالترتيب الصح من الأول.</p></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>أقصى عدد صور؟</summary><p>مفيش حد ثابت، لكن فوق 30–50 صورة على الموبايل المتصفح ممكن يبقى بطيء. الأفضل تعملهم على دفعات.</p></details><details><summary>الصور بتترفع؟</summary><p>لأ، إنشاء الـPDF بيتم بالكامل جوه المتصفح.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار الصور بالترتيب اللي عايزها في الـPDF.</li><li>رتب الصور بالسحب لو الترتيب غلط.</li><li>اختار مقاس الورقة واتجاهها.</li><li>دوس «تحويل» ونزّل ملف الـPDF.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>ينفع أضم صور من الموبايل؟</summary><p>أيوه، من معرض الصور أو الكاميرا. الملفات بتفضل على جهازك والتحويل بيتم في المتصفح.</p></details>
+    <details><summary>الـPDF بيطلع بحجم كبير؟</summary><p>لو الصور كبيرة، اضغطها الأول بأداة ضغط الصور وبعدها حوّلها PDF، الحجم بينزل بشكل واضح.</p></details>
+    <details><summary>أقدر أضيف صور لملف PDF موجود؟</summary><p>الأداة دي بتعمل ملف جديد من صور. لو عايز تضيف على ملف موجود، استخدم أداة دمج ملفات PDF.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/images-to-pdf.html">تحويل صور الموبايل لملف PDF واحد</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/image-converter.html" class="prev"><span>← الأداة السابقة</span><strong>تحويل صيغة الصور</strong></a>
     <a href="/tools/merge-pdf.html" class="next"><span>الأداة التالية →</span><strong>دمج ملفات PDF</strong></a>
@@ -74,7 +80,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/image-to-pdf.js" defer></script>
 </main>

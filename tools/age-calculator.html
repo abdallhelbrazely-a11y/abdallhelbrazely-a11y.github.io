@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة العمر","url":"https://abdallhelbrazely-a11y.github.io/tools/age-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"احسب عمرك بالسنوات والأشهر والأيام، واعرف يوم ميلادك، وكم باقي على عيد ميلادك، وتاريخك بالهجري. حاسبة مجانية بالعربي.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"حاسبات","item":"https://abdallhelbrazely-a11y.github.io/category/calc.html"},{"@type":"ListItem","position":3,"name":"حاسبة العمر","item":"https://abdallhelbrazely-a11y.github.io/tools/age-calculator.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إزاي بيتحسب العمر؟","acceptedAnswer":{"@type":"Answer","text":"بيتحسب بالسنوات والأشهر والأيام الكاملة من تاريخ الميلاد لحد النهارده، مع مراعاة السنوات الكبيسة وعدد أيام كل شهر."}},{"@type":"Question","name":"التاريخ الهجري بيطلع بأي تقويم؟","acceptedAnswer":{"@type":"Answer","text":"باستخدام تقويم أم القرى المتاح في المتصفح. ممكن يفرق يوم عن التقويم المحلي في مصر، فلو محتاج دقة رسمية راجع التقويم المحلي."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "الحساب بالتقويم الميلادي ولا الهجري؟", "acceptedAnswer": {"@type": "Answer", "text": "الاتنين. الأساس ميلادي، والنتيجة بتظهر كمان بالهجري، والفروق بتتحسب على طول السنة الحقيقية مش 365 يوم ثابتة."}}, {"@type": "Question", "name": "ليه النتيجة بتفرق يوم عن حساب تاني؟", "acceptedAnswer": {"@type": "Answer", "text": "حسب ما إذا كان يوم الميلاد بيتحسب ولا لأ، وحسب المنطقة الزمنية. فرق يوم واحد طبيعي ومش خطأ."}}, {"@type": "Question", "name": "ينفع أحسب العمر في تاريخ مستقبلي؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، حدد التاريخ اللي عايزه وهتشوف العمر عنده، مفيد في خطط التقاعد والمواعيد."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -49,9 +49,15 @@
 <div class="btn-row"><button class="btn" id="ag-run" type="button">احسب</button></div>
 <div id="ag-result"></div>
 <p class="hint">الحساب بيستخدم التقويم الميلادي، والتاريخ الهجري بيتحول تلقائيًا.</p></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>إزاي بيتحسب العمر؟</summary><p>بيتحسب بالسنوات والأشهر والأيام الكاملة من تاريخ الميلاد لحد النهارده، مع مراعاة السنوات الكبيسة وعدد أيام كل شهر.</p></details><details><summary>التاريخ الهجري بيطلع بأي تقويم؟</summary><p>باستخدام تقويم أم القرى المتاح في المتصفح. ممكن يفرق يوم عن التقويم المحلي في مصر، فلو محتاج دقة رسمية راجع التقويم المحلي.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار تاريخ الميلاد من التقويم.</li><li>لو محتاج، اختار تاريخ تاني تحسب العمر لحد عنده (افتراضيًا النهاردة).</li><li>شوف العمر بالسنين والشهور والأيام، وبالتقويم الهجري.</li><li>انسخ النتيجة لو محتاجها في نموذج أو مستند.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>الحساب بالتقويم الميلادي ولا الهجري؟</summary><p>الاتنين. الأساس ميلادي، والنتيجة بتظهر كمان بالهجري، والفروق بتتحسب على طول السنة الحقيقية مش 365 يوم ثابتة.</p></details>
+    <details><summary>ليه النتيجة بتفرق يوم عن حساب تاني؟</summary><p>حسب ما إذا كان يوم الميلاد بيتحسب ولا لأ، وحسب المنطقة الزمنية. فرق يوم واحد طبيعي ومش خطأ.</p></details>
+    <details><summary>ينفع أحسب العمر في تاريخ مستقبلي؟</summary><p>أيوه، حدد التاريخ اللي عايزه وهتشوف العمر عنده، مفيد في خطط التقاعد والمواعيد.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/age-date-calculations.html">حساب العمر والفرق بين تاريخين</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/uuid-generator.html" class="prev"><span>← الأداة السابقة</span><strong>مولّد UUID</strong></a>
     <a href="/tools/percentage-calculator.html" class="next"><span>الأداة التالية →</span><strong>حاسبة النسبة المئوية</strong></a>
@@ -74,7 +80,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/age-calculator.js" defer></script>
 </main>

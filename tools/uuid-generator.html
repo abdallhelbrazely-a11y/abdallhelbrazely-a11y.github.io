@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"مولّد UUID","url":"https://abdallhelbrazely-a11y.github.io/tools/uuid-generator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"ولّد UUID v4 عشوائي أو مجموعة معرّفات مرة واحدة، مع خيار الحروف الكبيرة. مجاني وجوه المتصفح بدون تسجيل.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات المطورين","item":"https://abdallhelbrazely-a11y.github.io/category/dev.html"},{"@type":"ListItem","position":3,"name":"مولّد UUID","item":"https://abdallhelbrazely-a11y.github.io/tools/uuid-generator.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"إيه اللي بيضمن إن UUID فريد؟","acceptedAnswer":{"@type":"Answer","text":"UUID v4 بيستخدم 122 بت عشوائية من مولّد أرقام آمن في المتصفح (crypto.randomUUID)، فاحتمال التكرار ضئيل جدًا."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إيه اللي بيضمن إن الـUUID فريد؟", "acceptedAnswer": {"@type": "Answer", "text": "UUID v4 بيستخدم 122 بت عشوائية من مولّد أرقام آمن في المتصفح، فاحتمال التكرار ضئيل جدًا عمليًا."}}, {"@type": "Question", "name": "ينفع أستخدمه كـID في قاعدة بيانات؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، وده استخدام شائع. بس خد بالك إنه أطول من الرقم التسلسلي وبياكل مساحة أكتر في الفهرس."}}, {"@type": "Question", "name": "الأداة بتحفظ المعرّفات؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. التوليد بيتم في المتصفح، ومفيش أي حاجة بتتبعت أو بتتحفظ."}}, {"@type": "Question", "name": "إيه الفرق بين v4 وv7؟", "acceptedAnswer": {"@type": "Answer", "text": "v4 عشوائي بالكامل، وv7 بيبدأ بالوقت فبيترتب زمنيًا. الأداة دي بتولّد v4."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -51,9 +51,15 @@
 </div>
 <div class="btn-row"><button class="btn" id="uu-run" type="button">ولّد</button><button class="btn secondary" id="uu-copy" type="button">نسخ الكل</button></div>
 <pre class="out-box" id="uu-out">—</pre></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>إيه اللي بيضمن إن UUID فريد؟</summary><p>UUID v4 بيستخدم 122 بت عشوائية من مولّد أرقام آمن في المتصفح (crypto.randomUUID)، فاحتمال التكرار ضئيل جدًا.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>حدد عدد المعرّفات اللي محتاجها.</li><li>علّم على «حروف كبيرة» أو «بدون شرطات» لو محتاج شكل معين.</li><li>دوس «ولّد».</li><li>دوس «نسخ الكل» وخد المعرّفات.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>إيه اللي بيضمن إن الـUUID فريد؟</summary><p>UUID v4 بيستخدم 122 بت عشوائية من مولّد أرقام آمن في المتصفح، فاحتمال التكرار ضئيل جدًا عمليًا.</p></details>
+    <details><summary>ينفع أستخدمه كـID في قاعدة بيانات؟</summary><p>أيوه، وده استخدام شائع. بس خد بالك إنه أطول من الرقم التسلسلي وبياكل مساحة أكتر في الفهرس.</p></details>
+    <details><summary>الأداة بتحفظ المعرّفات؟</summary><p>لأ. التوليد بيتم في المتصفح، ومفيش أي حاجة بتتبعت أو بتتحفظ.</p></details>
+    <details><summary>إيه الفرق بين v4 وv7؟</summary><p>v4 عشوائي بالكامل، وv7 بيبدأ بالوقت فبيترتب زمنيًا. الأداة دي بتولّد v4.</p></details>
+    </section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/url-encoder.html" class="prev"><span>← الأداة السابقة</span><strong>ترميز الروابط</strong></a>
     <a href="/tools/age-calculator.html" class="next"><span>الأداة التالية →</span><strong>حاسبة العمر</strong></a>
@@ -72,7 +78,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/uuid-generator.js" defer></script>
 </main>

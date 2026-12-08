@@ -23,7 +23,7 @@
 <script src="/assets/vendor/pdf-lib.min.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"دمج ملفات PDF","url":"https://abdallhelbrazely-a11y.github.io/tools/merge-pdf.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"ادمج ملفين PDF أو أكتر في ملف واحد بالترتيب اللي تختاره. الدمج بيتم جوه متصفحك، وملفاتك مش بتترفع على أي سيرفر.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات PDF","item":"https://abdallhelbrazely-a11y.github.io/category/pdf.html"},{"@type":"ListItem","position":3,"name":"دمج ملفات PDF","item":"https://abdallhelbrazely-a11y.github.io/tools/merge-pdf.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"الملفات المحمية بكلمة سر بتشتغل؟","acceptedAnswer":{"@type":"Answer","text":"لأ، الملفات المشفّرة أو المحمية بكلمة سر مش بتتقرأ. شيل الحماية الأول (من برنامج قارئ PDF) وبعدين ادمجها."}},{"@type":"Question","name":"فيه حد لعدد الملفات؟","acceptedAnswer":{"@type":"Answer","text":"مفيش حد ثابت، لكن الملفات الكبيرة جدًا (أكتر من 100 ميجا إجمالًا) ممكن تبطّأ على الموبايل."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "فيه حد أقصى لعدد الملفات؟", "acceptedAnswer": {"@type": "Answer", "text": "الحد العملي هو حجم الذاكرة في جهازك، لأن الدمج بيتم في المتصفح. عشرين ملف عادي جدًا."}}, {"@type": "Question", "name": "الملف بيتحمي بكلمة سر؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، الملف بيطلع مفتوح. لو محتاج تحميه، استخدم برنامج بيسمح بباسورد بعد الدمج."}}, {"@type": "Question", "name": "الترتيب بيتحدد إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بترتيب الملفات في القايمة. رتبهم قبل الدمج، لأن الترتيب اللي في القايمة هو ترتيب الصفحات في الناتج."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -48,9 +48,14 @@
 <div class="btn-row"><button class="btn" id="mg-run" type="button">ادمج الملفات</button></div>
 <div id="mg-result"></div>
 <p class="hint">الترتيب بيتبع ترتيب اختيارك للملفات. لو محتاج ترتيب تاني، اختارهم بالترتيب الصح أو استخدم أداة استخراج الصفحات بعد الدمج.</p></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
-    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار ملفات PDF (بالترتيب المطلوب).</li><li>اضغط «ادمج الملفات».</li><li>حمّل الملف الناتج.</li></ol></section>
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>الملفات المحمية بكلمة سر بتشتغل؟</summary><p>لأ، الملفات المشفّرة أو المحمية بكلمة سر مش بتتقرأ. شيل الحماية الأول (من برنامج قارئ PDF) وبعدين ادمجها.</p></details><details><summary>فيه حد لعدد الملفات؟</summary><p>مفيش حد ثابت، لكن الملفات الكبيرة جدًا (أكتر من 100 ميجا إجمالًا) ممكن تبطّأ على الموبايل.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار ملفات الـPDF اللي عايز تدمجها.</li><li>رتب الملفات بالترتيب اللي عايزه.</li><li>دوس «دمج» واستنى ثانية.</li><li>نزّل الملف المدموج.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>فيه حد أقصى لعدد الملفات؟</summary><p>الحد العملي هو حجم الذاكرة في جهازك، لأن الدمج بيتم في المتصفح. عشرين ملف عادي جدًا.</p></details>
+    <details><summary>الملف بيتحمي بكلمة سر؟</summary><p>لأ، الملف بيطلع مفتوح. لو محتاج تحميه، استخدم برنامج بيسمح بباسورد بعد الدمج.</p></details>
+    <details><summary>الترتيب بيتحدد إزاي؟</summary><p>بترتيب الملفات في القايمة. رتبهم قبل الدمج، لأن الترتيب اللي في القايمة هو ترتيب الصفحات في الناتج.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/merge-split-pdf.html">دمج وتقسيم ملفات PDF: الطريقة الصح</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/image-to-pdf.html" class="prev"><span>← الأداة السابقة</span><strong>صور إلى PDF</strong></a>
     <a href="/tools/split-pdf.html" class="next"><span>الأداة التالية →</span><strong>استخراج صفحات PDF</strong></a>
@@ -61,7 +66,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/merge-pdf.js" defer></script>
 </main>

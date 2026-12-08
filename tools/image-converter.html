@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"تحويل صيغة الصور","url":"https://abdallhelbrazely-a11y.github.io/tools/image-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"حوّل صورك بين JPG وPNG وWebP بضغطة، جوه المتصفح وبدون رفع. مفيدة لتحويل صور PNG الشفافة أو تصغير صور الموقع.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات الصور","item":"https://abdallhelbrazely-a11y.github.io/category/image.html"},{"@type":"ListItem","position":3,"name":"تحويل صيغة الصور","item":"https://abdallhelbrazely-a11y.github.io/tools/image-converter.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ليه أحوّل لـWebP؟","acceptedAnswer":{"@type":"Answer","text":"WebP بيدي حجم أقل بنسبة 25–35% من JPG بنفس الجودة تقريبًا، ومعظم المتصفحات الحديثة بتدعمه. مناسب لصور المواقع."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "إمتى أختار WebP؟", "acceptedAnswer": {"@type": "Answer", "text": "لو الصورة رايحة لموقع أو متجر. WebP بيطلع أصغر من JPG بنفس الشكل، وكل المتصفحات الحديثة بتدعمه."}}, {"@type": "Question", "name": "إمتى أختار PNG؟", "acceptedAnswer": {"@type": "Answer", "text": "لو محتاج شفافية أو الصورة فيها نص ورسومات حادة. PNG بيحافظ على الحواف أحسن من JPG."}}, {"@type": "Question", "name": "لو حوّلت صورة شفافة لـJPG الخلفية هتبقى إيه؟", "acceptedAnswer": {"@type": "Answer", "text": "بتطلع بيضا، لأن JPG مش بيدعم الشفافية. لو محتاج تحتفظ بالشفافية، خليك في PNG أو WebP."}}, {"@type": "Question", "name": "التحويل بيتم فين؟", "acceptedAnswer": {"@type": "Answer", "text": "جوه المتصفح. الملفات مش بتترفع ولا بتتحفظ عندنا."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -53,9 +53,16 @@
 <div class="btn-row"><button class="btn" id="cv-run" type="button">حوّل</button><button class="btn secondary" id="cv-all" type="button" hidden>تحميل الكل</button></div>
 <div id="cv-result"></div>
 <p class="hint">PNG بيدعم الشفافية، JPG مش بيدعمها — لو حوّلت صورة شفافة لـJPG الخلفية هتطلع بيضاء.</p></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>ليه أحوّل لـWebP؟</summary><p>WebP بيدي حجم أقل بنسبة 25–35% من JPG بنفس الجودة تقريبًا، ومعظم المتصفحات الحديثة بتدعمه. مناسب لصور المواقع.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>اختار الصور اللي عايز تحوّلها.</li><li>اختار الصيغة الناتجة: JPG أو PNG أو WebP.</li><li>ظبط الجودة لو الصيغة الناتجة JPG أو WebP.</li><li>نزّل الملفات، أو نزّل الكل مرة واحدة.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>إمتى أختار WebP؟</summary><p>لو الصورة رايحة لموقع أو متجر. WebP بيطلع أصغر من JPG بنفس الشكل، وكل المتصفحات الحديثة بتدعمه.</p></details>
+    <details><summary>إمتى أختار PNG؟</summary><p>لو محتاج شفافية أو الصورة فيها نص ورسومات حادة. PNG بيحافظ على الحواف أحسن من JPG.</p></details>
+    <details><summary>لو حوّلت صورة شفافة لـJPG الخلفية هتبقى إيه؟</summary><p>بتطلع بيضا، لأن JPG مش بيدعم الشفافية. لو محتاج تحتفظ بالشفافية، خليك في PNG أو WebP.</p></details>
+    <details><summary>التحويل بيتم فين؟</summary><p>جوه المتصفح. الملفات مش بتترفع ولا بتتحفظ عندنا.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/image-formats.html">JPG وPNG وWebP: امتى تستخدم كل صيغة</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/image-resizer.html" class="prev"><span>← الأداة السابقة</span><strong>تغيير مقاس الصور</strong></a>
     <a href="/tools/image-to-pdf.html" class="next"><span>الأداة التالية →</span><strong>صور إلى PDF</strong></a>
@@ -74,7 +81,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/image-converter.js" defer></script>
 </main>

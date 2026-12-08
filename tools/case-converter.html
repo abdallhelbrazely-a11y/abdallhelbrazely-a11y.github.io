@@ -23,7 +23,7 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"تحويل حالة الأحرف","url":"https://abdallhelbrazely-a11y.github.io/tools/case-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ar","description":"حوّل النص لحروف كبيرة أو صغيرة أو حالة العنوان بضغطة. أداة مجانية للنصوص الإنجليزية، وبتشتغل مع العربي كمان في عكس النص وحذف المسافات.","offers":{"@type":"Offer","price":"0","priceCurrency":"EGP"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://abdallhelbrazely-a11y.github.io/"},{"@type":"ListItem","position":2,"name":"أدوات النصوص","item":"https://abdallhelbrazely-a11y.github.io/category/text.html"},{"@type":"ListItem","position":3,"name":"تحويل حالة الأحرف","item":"https://abdallhelbrazely-a11y.github.io/tools/case-converter.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل الأداة بتغيّر العربي؟","acceptedAnswer":{"@type":"Answer","text":"لأ، الحروف العربية ليس لها حالة كبيرة أو صغيرة، فبتفضل زي ما هي. التحويل بيأثر على الحروف اللاتينية."}},{"@type":"Question","name":"إيه الفرق بين Title Case وCapitalize Each Word؟","acceptedAnswer":{"@type":"Answer","text":"الاتنين بيحوّلوا أول حرف لكل كلمة لكبير؛ الفرق إن Title Case بيسيب حروف الجر الصغيرة (of, the, and) صغيرة في النص الطويل."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "بتحوّل العربي كمان ولا الإنجليزي بس؟", "acceptedAnswer": {"@type": "Answer", "text": "العربي مفيهوش حروف كبيرة وصغيرة، فالتغيير الحقيقي بيبان في الإنجليزي. العربي بيفضل زي ما هو، وده طبيعي."}}, {"@type": "Question", "name": "حالة العنوان بتشتغل إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بتعمل أول حرف كبير في كل كلمة. مفيدة في العناوين الإنجليزية وأسماء الملفات، ومش مستحبة في النص الطويل."}}, {"@type": "Question", "name": "النص الأصلي بيتغير؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. النص اللي كتبته بيفضل زي ما هو، والتحويل بيظهر في مربع النتيجة، وانت اللي بتنسخه."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
       <span class="brand-mark" aria-hidden="true">أ</span>
       <span class="brand-text"><strong>أدواتك</strong><small>أدوات مجانية تشتغل في متصفحك</small></span>
     </a>
-    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/about.html">عن الموقع</a></nav>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/tools/">كل الأدوات</a><a href="/guides/">أدلة</a><a href="/about.html">عن الموقع</a></nav>
   </div>
   <div class="cat-bar"><div class="wrap cat-bar-inner"><a href="/category/image.html">أدوات الصور</a><a href="/category/pdf.html">أدوات PDF</a><a href="/category/text.html">أدوات النصوص</a><a href="/category/dev.html">أدوات المطورين</a><a href="/category/calc.html">حاسبات</a><a href="/category/daily.html">أدوات يومية</a></div></div>
 </header>
@@ -61,9 +61,15 @@
   <button class="btn ghost small" id="cc-clear" type="button">مسح</button>
 </div>
 <p class="hint">الحروف العربية مفيهاش حالة (كبير/صغير)، فالأداة بتسيب العربي زي ما هو وبتحوّل الإنجليزي بس.</p></section>
-    <div class="ad-slot ad-inline" data-ad="inline" aria-hidden="true"><span>مساحة إعلان</span></div>
     
-    <section class="faq"><h2>أسئلة متكررة</h2><details><summary>هل الأداة بتغيّر العربي؟</summary><p>لأ، الحروف العربية ليس لها حالة كبيرة أو صغيرة، فبتفضل زي ما هي. التحويل بيأثر على الحروف اللاتينية.</p></details><details><summary>إيه الفرق بين Title Case وCapitalize Each Word؟</summary><p>الاتنين بيحوّلوا أول حرف لكل كلمة لكبير؛ الفرق إن Title Case بيسيب حروف الجر الصغيرة (of, the, and) صغيرة في النص الطويل.</p></details></section>
+    
+    <section class="how"><h2>طريقة الاستخدام</h2><ol><li>الصق النص أو اكتبه في المربع.</li><li>اختار الحالة اللي عايزها: حروف كبيرة، صغيرة، عنوان، أو أول حرف من كل جملة.</li><li>النتيجة بتظهر تحت على طول، من غير ما تدوس أي زرار.</li><li>دوس «نسخ» وروح الصق النص في مكانه.</li></ol></section>
+    <section class="faq"><h2>أسئلة متكررة</h2>
+    <details><summary>بتحوّل العربي كمان ولا الإنجليزي بس؟</summary><p>العربي مفيهوش حروف كبيرة وصغيرة، فالتغيير الحقيقي بيبان في الإنجليزي. العربي بيفضل زي ما هو، وده طبيعي.</p></details>
+    <details><summary>حالة العنوان بتشتغل إزاي؟</summary><p>بتعمل أول حرف كبير في كل كلمة. مفيدة في العناوين الإنجليزية وأسماء الملفات، ومش مستحبة في النص الطويل.</p></details>
+    <details><summary>النص الأصلي بيتغير؟</summary><p>لأ. النص اللي كتبته بيفضل زي ما هو، والتحويل بيظهر في مربع النتيجة، وانت اللي بتنسخه.</p></details>
+    </section>
+    <section class="why"><h2>اقرا كمان</h2><p class="muted">شرح أوسع بالخطوات والأمثلة: <a href="/guides/clean-arabic-text.html">تنظيف النص العربي قبل النشر</a></p></section>
     <nav class="pager" aria-label="التنقل بين الأدوات">
     <a href="/tools/word-counter.html" class="prev"><span>← الأداة السابقة</span><strong>عداد الكلمات والحروف</strong></a>
     <a href="/tools/text-cleaner.html" class="next"><span>الأداة التالية →</span><strong>تنظيف النص</strong></a>
@@ -86,7 +92,7 @@
   <span class="tool-go" aria-hidden="true"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a></div></section>
   </div>
-  <aside class="side-col"><div class="ad-slot ad-side" data-ad="side" aria-hidden="true"><span>مساحة إعلان</span></div><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
+  <aside class="side-col"><div class="side-note"><strong>خصوصيتك</strong><p>الملف بيتعالج جوه المتصفح بتاعك ومش بيترفع على أي سيرفر.</p></div></aside>
 </div>
 <script src="/assets/tools/case-converter.js" defer></script>
 </main>
